@@ -3781,7 +3781,7 @@ html[data-mi-dir=rtl] .rw6-pc-s04 .rw6-pc-s04__metric-unit {
 .rw6-pc-s06 .rw6-pc-s06__thickness {
     align-items: flex-start;
     width: 4.39063rem;
-    margin-top: .34375rem;
+    margin-top: .26375rem;
     display: flex
 }
 
@@ -3791,7 +3791,6 @@ html[data-mi-dir=rtl] .rw6-pc-s04 .rw6-pc-s04__metric-unit {
     background: linear-gradient(#d59669 18%, #9c6843 100%);
     -webkit-background-clip: text;
     background-clip: text;
-    width: 1.625rem;
     margin-top: .76172rem;
     font-size: .15625rem;
     line-height: .19531rem
@@ -3915,7 +3914,7 @@ html[data-mi-dir=rtl] .rw6-pc-s06 .rw6-pc-s06__thickness-unit {
 .rw6-pc-s08 .rw6-pc-s08__title {
     color: #fff;
     word-break: break-word;
-    width: 4.96094rem;
+    width: 5.96094rem;
     font-size: .23438rem;
     line-height: .28125rem
 }
@@ -4410,7 +4409,7 @@ html[data-mi-dir=rtl] .rw6-pc-s12 .rw6-pc-s12__metric-unit {
 .rw6-pc-s16 .rw6-pc-s16__desc {
     color: rgba(108, 108, 108, .9);
     word-break: break-word;
-    width: 5.75781rem;
+    width: 6.75781rem;
     margin-top: .11328rem;
     font-size: .10156rem;
     line-height: .14063rem
